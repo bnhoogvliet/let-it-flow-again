@@ -27,14 +27,27 @@ sections:
             brightness: 0.5
           size: cover
           position: center
-          parallax: false      
+          parallax: false
+  - block: cta-card
+    content:
+      title: 
+      text: |
+        ## 🎄 Een cadeau van rust en aandacht
+
+        <p> Geef een cadeau dat het verschil maakt, geef iemand een moment om op adem te komen.
+        Met een NEI-behandeling schenk je geen spullen, maar rust, helderheid en een zachte reset. Een cadeau dat fluistert: “Je verdient dit. Zorg goed voor jezelf.” </p>
+
+        Licht, lief en vol aandacht precies wat iemand soms nodig heeft.
+
+        Een klein gebaar met grote impact. 💛
+        Mail of app voor de mogelijkheden
+    design:
+      css_class: "cta-bg"
+      spacing:
+        padding: ["6", "6", "6", "6"]            
   - block: markdown
     content:
       text: |
-
-        ## Nieuw: Energetische Wandeling
-        ![screen reader text](wandeling.jpeg)
-
         ## Ontdek NEI-therapie
 
         <p>Voel je dat er iets wringt, maar kun je er geen vinger op leggen? NEI-therapie helpt je naar de kern.</p>
@@ -48,6 +61,9 @@ sections:
 
          <p>Nieuwsgierig wat NEI voor jou kan doen? Ik help je graag.</p>
          {{< button url="/afspraak/" text="Plan direct een afspraak in!" >}}
+
+        ## Nieuw: Energetische Wandeling
+        ![screen reader text](wandeling.jpeg)
 
   - block: cta-card
     content:
