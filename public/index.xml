@@ -7,7 +7,7 @@
     <description>Ontdek NEI-therapie</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>nl</language><lastBuildDate>Tue, 24 Oct 2023 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/logo_hu_3d2e37b11d8ef115.png</url>
+      <url>http://localhost:1313/media/logo_hu_c9eb64042b8e9ce5.png</url>
       <title>Ontdek NEI-therapie</title>
       <link>http://localhost:1313/</link>
     </image>
@@ -208,9 +208,9 @@
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-full&#34; &gt;
           &lt;img alt=&#34;screen reader text&#34; 
-               srcset=&#34;http://localhost:1313/media/paarden_hu_841c6e082ec78c70.webp 320w, http://localhost:1313/media/paarden_hu_edfd807d01244d43.webp 480w, http://localhost:1313/media/paarden_hu_18dfa8b5ed2be67f.webp 760w&#34;
+               srcset=&#34;http://localhost:1313/media/paarden_hu_beb25532e083d25b.webp 320w, http://localhost:1313/media/paarden_hu_64fea70adc7734ad.webp 480w, http://localhost:1313/media/paarden_hu_2a0f1dc42fc2eb85.webp 760w&#34;
                sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
-               src=&#34;http://localhost:1313/media/paarden_hu_841c6e082ec78c70.webp&#34;
+               src=&#34;http://localhost:1313/media/paarden_hu_beb25532e083d25b.webp&#34;
                width=&#34;760&#34;
                height=&#34;490&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -505,9 +505,9 @@ Het energetisch onderhoud kan worden ingezet op een moment dat dit binnen jouw p
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-full&#34; &gt;
           &lt;img alt=&#34;screen reader text&#34; 
-               srcset=&#34;http://localhost:1313/media/heide_hu_b469bb0c551d5da7.webp 320w, http://localhost:1313/media/heide_hu_ad642fe61ae00685.webp 480w, http://localhost:1313/media/heide_hu_b865139198120ef.webp 760w&#34;
+               srcset=&#34;http://localhost:1313/media/heide_hu_b9e27481ccf00541.webp 320w, http://localhost:1313/media/heide_hu_a9188f7e97d4dedc.webp 480w, http://localhost:1313/media/heide_hu_e429604fca1f50b8.webp 760w&#34;
                sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
-               src=&#34;http://localhost:1313/media/heide_hu_b469bb0c551d5da7.webp&#34;
+               src=&#34;http://localhost:1313/media/heide_hu_b9e27481ccf00541.webp&#34;
                width=&#34;760&#34;
                height=&#34;571&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -572,9 +572,9 @@ Op de lange termijn kunnen deze onverwerkte emoties leiden tot fysieke klachten,
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-full&#34; &gt;
           &lt;img alt=&#34;screen reader text&#34; 
-               srcset=&#34;http://localhost:1313/media/natasja-update_hu_74441b27051ff53b.webp 320w, http://localhost:1313/media/natasja-update_hu_de67b01c9c9e7442.webp 480w, http://localhost:1313/media/natasja-update_hu_349777d42b337ce9.webp 760w&#34;
+               srcset=&#34;http://localhost:1313/media/natasja-update_hu_4dc824986093669e.webp 320w, http://localhost:1313/media/natasja-update_hu_2e956637c0d0286d.webp 480w, http://localhost:1313/media/natasja-update_hu_bb1d006e24f73ae3.webp 760w&#34;
                sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
-               src=&#34;http://localhost:1313/media/natasja-update_hu_74441b27051ff53b.webp&#34;
+               src=&#34;http://localhost:1313/media/natasja-update_hu_4dc824986093669e.webp&#34;
                width=&#34;760&#34;
                height=&#34;507&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

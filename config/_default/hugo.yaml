@@ -12,7 +12,7 @@ baseURL: 'https://example.com/' # Website URL
 
 cascade:
   # Blog post options
-  - _target:
+  - target:
       path: /blog/**
       kind: page
     pager: true
@@ -29,7 +29,7 @@ cascade:
       navbar:
         enable: true
   # Blog section options
-  - _target:
+  - target:
       path: /blog/*
       kind: section
     # Set the listing view
@@ -68,9 +68,15 @@ outputs:
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 90
+  jpeg:
+    quality: 90
+  webp:
+    quality: 90
+    hint: picture
+  avif:
+    quality: 85
+    hint: photo
   anchor: smart
-  hint: picture
 timeout: 600000
 taxonomies:
   tag: tags
